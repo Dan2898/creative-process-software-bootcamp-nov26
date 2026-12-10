@@ -5,6 +5,10 @@
 // only the words inside it change. During the guided build we will give that
 // repeated shape a name of its own.
 
+// let name: string = "dan the man"
+// name = 42
+
+import filmcard
 function App() {
   return (
     <>
